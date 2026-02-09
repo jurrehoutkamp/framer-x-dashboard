@@ -140,23 +140,23 @@ export default function Dashboard() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
           <MetricCard
             title="Total Mentions"
-            value={metrics?.summary.totalTweets ?? 0}
+            value={metrics?.summary?.totalTweets ?? 0}
             subtitle={`Last ${period}`}
           />
           <MetricCard
             title="Avg Engagement"
-            value={metrics?.summary.avgEngagement ?? 0}
+            value={metrics?.summary?.avgEngagement ?? 0}
             subtitle="Score per tweet"
           />
           <MetricCard
             title="Unique Authors"
-            value={metrics?.summary.totalAuthors ?? 0}
+            value={metrics?.summary?.totalAuthors ?? 0}
             subtitle="People talking"
           />
           <MetricCard
             title="Positive Sentiment"
             value={`${
-              metrics?.summary.sentimentBreakdown
+              metrics?.summary?.sentimentBreakdown
                 ? Math.round(
                     (metrics.summary.sentimentBreakdown.positive /
                       (metrics.summary.sentimentBreakdown.positive +
@@ -198,9 +198,9 @@ export default function Dashboard() {
 
               {/* Sentiment */}
               <SentimentGauge
-                positive={metrics?.summary.sentimentBreakdown.positive ?? 0}
-                negative={metrics?.summary.sentimentBreakdown.negative ?? 0}
-                neutral={metrics?.summary.sentimentBreakdown.neutral ?? 0}
+                positive={metrics?.summary?.sentimentBreakdown?.positive ?? 0}
+                negative={metrics?.summary?.sentimentBreakdown?.negative ?? 0}
+                neutral={metrics?.summary?.sentimentBreakdown?.neutral ?? 0}
               />
 
               {/* Top tweets */}
